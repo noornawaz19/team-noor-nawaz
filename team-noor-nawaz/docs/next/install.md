@@ -1,0 +1,1 @@
+pnpm create next-app@latest accounting-app --yes --src-dir
